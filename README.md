@@ -10,3 +10,11 @@
 
 
 
+\## Вывод таблицы переходов
+
+
+
+```bash
+
+python distributor.py --table
+

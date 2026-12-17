@@ -14,7 +14,7 @@ def main():
     if "--table" in sys.argv:
         show_table()
     else:
-        print("Последовательность:", " ".join(map(str, SEQUENCE)))
+        print("последовательность:", " ".join(map(str, SEQUENCE)))
 
 if __name__ == "__main__":
     main()
